@@ -1,5 +1,7 @@
 # StreamHub · Guida rapida
 
+StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puoi creare liste personali, riprendere la visione da dove ti eri fermato e trasmettere il video a una TV compatibile.
+
 [Scarica l’ultima versione per Windows](https://github.com/Diaci04/StreamHub-releases/releases/latest) · [Tutte le versioni](https://github.com/Diaci04/StreamHub-releases/releases)
 
 ## Installazione e primo avvio
@@ -9,9 +11,13 @@
 3. In **Impostazioni → Provider** scegli le fonti e, se usi file locali, indica le cartelle dei video. Il catalogo fornisce schede e locandine. La disponibilità del video dipende dalle fonti attive.
 4. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
+### Come attivare il catalogo TMDB
+
+Accedi a [TMDB → Impostazioni → API](https://www.themoviedb.org/settings/api) e richiedi l’accesso se necessario. In **Impostazioni → Catalogo** di StreamHub incolla la **Chiave API (v3)** oppure il **Token di accesso in lettura (v4)** e salva. TMDB fornisce titoli, trame e locandine. Se vedi le schede ma il video non parte, controlla le fonti.
+
 ## Fonti e addon
 
-Dal profilo adulto apri **Addon → Scopri** oppure incolla il collegamento al manifest. Controlla il dominio prima di installare un servizio. Usa fonti affidabili e contenuti che hai diritto di riprodurre. I collegamenti personalizzati possono contenere credenziali, tienili privati.
+Dal profilo adulto apri **Addon → Scopri** oppure incolla il collegamento al manifest. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
 
 La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
 
