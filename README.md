@@ -7,15 +7,22 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 ## Installazione e primo avvio
 
 1. Apri **Assets** nell’ultima versione. Scarica il file che termina in `_x64-setup.exe` e avvialo. I file `.sig` e `.json` servono all’aggiornamento automatico.
-2. Apri StreamHub e scegli il profilo. Se il catalogo richiede una chiave personale, inserisci quella di [TMDB](https://www.themoviedb.org/settings/api) nelle impostazioni.
-3. In **Impostazioni → Provider** scegli le fonti e, se usi file locali, indica le cartelle dei video. Il catalogo fornisce schede e locandine. La disponibilità del video dipende dalle fonti attive.
-4. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
+2. Alla prima apertura scegli **Predefinita** per partire con il catalogo automatico e le fonti integrate. I profili adulti includono Toastflix, Torrentio e OpenSubtitles v3. Con **Avanzata** puoi scegliere personalmente tutti i servizi e parti con provider e automatismi disattivati.
+3. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** vicino al profilo. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
+4. Per i file locali scegli le cartelle in **Impostazioni → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
-### Come attivare il catalogo TMDB
+## Novità della 0.11.0
 
-Accedi a [TMDB → Impostazioni → API](https://www.themoviedb.org/settings/api) e richiedi l’accesso se necessario. In **Impostazioni → Catalogo** di StreamHub incolla la **Chiave API (v3)** oppure il **Token di accesso in lettura (v4)** e salva. TMDB fornisce titoli, trame e locandine. Se vedi le schede ma il video non parte, controlla le fonti.
+- **Catalogo automatico.** Con la configurazione predefinita puoi iniziare senza registrarti su TMDB. Le ricerche e le richieste di metadati passano per il servizio Cloudflare di StreamHub. Quando TMDB è indisponibile, Home e Cerca possono aprire Cinemeta per i profili adulti. Le schede alternative possono essere in inglese e non condividono la cronologia TMDB.
+- **Ricerca.** Digita un titolo, un attore o un regista. Puoi anche iniziare un cognome, ad esempio «Michael Jacks» per cercare *Michael*. Nelle ricerche per attore contano la posizione nel cast, il numero di voti e la valutazione del film. Doppiaggi e immagini d’archivio hanno meno peso quando sono segnalati. Premi Invio per cercare subito. Aggiungi l’anno per distinguere i remake. Le ricerche ripetute riutilizzano i risultati recenti.
+- **Consigli.** StreamHub combina i dati di catalogo con le tue preferenze sul dispositivo. Due profili possono avere consigli diversi anche con il catalogo condiviso.
+- **[Catalogo mobile](https://streamhub-api.davide-iaci.workers.dev/).** Tendenze raccoglie i titoli della settimana su TMDB. La mia lista rimane nel browser del telefono. Al momento la pagina consente di cercare e salvare titoli. La riproduzione e la sincronizzazione con il PC non sono incluse.
 
-## Novità della 0.10.0
+### Chiave TMDB personale facoltativa
+
+Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttamente a TMDB, accedi a [TMDB → Impostazioni → API](https://www.themoviedb.org/settings/api) e richiedi l’accesso se necessario. Incolla la **Chiave API (v3)** oppure il **Token di accesso in lettura (v4)** e salva. La chiave personale ha la precedenza. Se vedi le schede ma il video non parte, controlla le fonti.
+
+## Preferenze e statistiche
 
 - **Scheda del film.** Usa **Non mi piace**, **Mi piace** o **Preferito** per orientare i consigli. Il cuore aggiunge anche il film ai Preferiti. Premi di nuovo per annullare il giudizio. Se il film appartiene a una saga, nella scheda trovi gli altri capitoli disponibili su TMDB.
 - **Home.** L’affinità è una stima basata sui gusti del profilo. La croce sulla locandina nasconde un consiglio senza assegnare un voto. Per rivederlo usa **Ripristina ultimo**.
