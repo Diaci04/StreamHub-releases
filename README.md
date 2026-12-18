@@ -15,9 +15,16 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 
 Accedi a [TMDB → Impostazioni → API](https://www.themoviedb.org/settings/api) e richiedi l’accesso se necessario. In **Impostazioni → Catalogo** di StreamHub incolla la **Chiave API (v3)** oppure il **Token di accesso in lettura (v4)** e salva. TMDB fornisce titoli, trame e locandine. Se vedi le schede ma il video non parte, controlla le fonti.
 
+## Novità della 0.10.0
+
+- **Scheda del film.** Usa **Non mi piace**, **Mi piace** o **Preferito** per orientare i consigli. Il cuore aggiunge anche il film ai Preferiti. Premi di nuovo per annullare il giudizio. Se il film appartiene a una saga, nella scheda trovi gli altri capitoli disponibili su TMDB.
+- **Home.** L’affinità è una stima basata sui gusti del profilo. La croce sulla locandina nasconde un consiglio senza assegnare un voto. Per rivederlo usa **Ripristina ultimo**.
+- **Impostazioni → Generali.** Qui puoi mostrare di nuovo i titoli già visti nelle sezioni esplorative. Puoi anche attivare **Luce sulla locandina del film**. Apri la scheda di un film e lascia il mouse per un attimo sulla locandina grande.
+- **La mia lista → Statistiche.** Scegli un anno per vedere quanto hai guardato, i titoli e i generi a cui hai dedicato più tempo e la distribuzione delle visioni per mese.
+
 ## Fonti e addon
 
-Dal profilo adulto apri **Addon → Scopri** oppure incolla il collegamento al manifest. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
+Dal profilo adulto apri **Addon → Scopri**. Cerca un servizio, seleziona il nome per leggere i dettagli e premi **Installa ora**. Se il servizio richiede una configurazione, completala nella finestra dedicata. Se il link non torna automaticamente, usa **Apri nel browser** e incolla il collegamento al manifest in StreamHub. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
 
 La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
 
