@@ -36,7 +36,11 @@ Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttam
 
 Dal profilo adulto apri **Addon → Scopri**. Cerca un servizio, seleziona il nome per leggere i dettagli e premi **Installa ora**. Se il servizio richiede una configurazione, completala nella finestra dedicata. Se il link non torna automaticamente, usa **Apri nel browser** e incolla il collegamento al manifest in StreamHub. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
 
-A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, attende Toastflix fino a sei secondi. Puoi cambiare fonte manualmente dal player. Il test di velocità parte solo su richiesta nelle statistiche del player. Se gli addon non rispondono, StreamHub riprova automaticamente e ripete la ricerca al ritorno della rete.
+A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, attende Toastflix fino a sei secondi. Puoi cambiare fonte manualmente dal player. Il test di velocità parte solo su richiesta nelle statistiche del player.
+
+Se la connessione si interrompe, StreamHub ripete la ricerca quando torna la rete. Se il film non parte dopo i tentativi automatici, premi **Riprova** oppure **Scegli fonte**. Se l’elenco è vuoto puoi scegliere su quale servizio ripetere la ricerca.
+
+Per chiudere statistiche, audio, sottotitoli, timer o trasmissione, fai clic sul video fuori dal pannello. La riproduzione prosegue senza interruzioni.
 
 La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. I sottotitoli partono disattivati, salvo preferenze esplicite. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
 
