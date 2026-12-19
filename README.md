@@ -8,7 +8,7 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 
 1. Apri **Assets** nell’ultima versione. Scarica il file che termina in `_x64-setup.exe` e avvialo. I file `.sig` e `.json` servono all’aggiornamento automatico.
 2. Alla prima apertura scegli **Predefinita** per partire con il catalogo automatico e le fonti integrate. I profili adulti includono Toastflix, Torrentio e OpenSubtitles v3. Con **Avanzata** puoi scegliere personalmente tutti i servizi e parti con provider e automatismi disattivati.
-3. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** vicino al profilo. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
+3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
 ## Novità della 0.11.0
@@ -24,8 +24,10 @@ Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttam
 
 ## Preferenze e statistiche
 
-- **Scheda del film.** Usa **Non mi piace**, **Mi piace** o **Preferito** per orientare i consigli. Il cuore aggiunge anche il film ai Preferiti. Premi di nuovo per annullare il giudizio. Se il film appartiene a una saga, nella scheda trovi gli altri capitoli disponibili su TMDB.
-- **Home.** L’affinità è una stima basata sui gusti del profilo. La croce sulla locandina nasconde un consiglio senza assegnare un voto. Per rivederlo usa **Ripristina ultimo**.
+- **Scheda del film.** Premi **+** per aggiungere il titolo alla tua lista. Quando disponibile, l’affinità stima quanto il titolo corrisponde ai tuoi gusti. Usa **Non mi piace**, **Mi piace** o **Preferito** per orientare i consigli. Il cuore aggiunge anche il film ai Preferiti. Premi di nuovo per annullare il giudizio. Se il film appartiene a una saga, nella scheda trovi gli altri capitoli disponibili su TMDB.
+- **Scegli per me** propone un film della Home che non risulta completato nel profilo. Se hai poco tempo, scegli una durata massima. Puoi chiedere un altro titolo prima di avviare il film.
+- **Continua la saga** cerca il seguito dei film completati di recente. **Nuovi episodi** propone il prossimo episodio già uscito delle serie in cronologia. Per gli episodi iniziati usa **Continua a guardare**.
+- **Home.** I film completati possono tornare nella fila **Da rivedere** dopo sei mesi. Per quelli segnati a mano bastano 30 giorni, salvo visioni recenti su StreamHub. La croce sulla locandina nasconde un consiglio senza assegnare un voto. Per rivederlo usa **Ripristina ultimo**.
 - **Impostazioni → Generali.** Qui puoi mostrare di nuovo i titoli già visti nelle sezioni esplorative. Puoi anche attivare **Luce sulla locandina del film**. Apri la scheda di un film e lascia il mouse per un attimo sulla locandina grande.
 - **La mia lista → Statistiche.** Scegli un anno per vedere quanto hai guardato, i titoli e i generi a cui hai dedicato più tempo e la distribuzione delle visioni per mese.
 
@@ -33,9 +35,14 @@ Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttam
 
 Dal profilo adulto apri **Addon → Scopri**. Cerca un servizio, seleziona il nome per leggere i dettagli e premi **Installa ora**. Se il servizio richiede una configurazione, completala nella finestra dedicata. Se il link non torna automaticamente, usa **Apri nel browser** e incolla il collegamento al manifest in StreamHub. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
 
-La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
+A parità di lingua, StreamHub dà precedenza ai flussi diretti compatibili di Toastflix e concede fino a tre secondi alla ricerca se è già pronto un torrent. Con una rete stimata da 80 Mbit/s in su, un torrent con molti seed può partire prima. La stima usa i dati disponibili sul dispositivo e i trasferimenti recenti. Il test di velocità parte solo su richiesta.
+
+La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. I sottotitoli partono disattivati, salvo preferenze esplicite. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
 
 ## Durante la visione
+
+- **Timer di spegnimento**. Apri l’orologio nel player e scegli da 15 a 90 minuti. Alla scadenza StreamHub mette in pausa il video o interrompe la trasmissione alla TV. Il computer resta acceso. **A fine video** impedisce l’avvio automatico dell’episodio successivo. Uscendo dal player annulli il timer.
+- **Diagnostica**. Premi **I** durante la visione per controllare la scelta della fonte addon, la stima di rete se disponibile, il buffer e la risoluzione. Durante la trasmissione puoi verificare se il video viene convertito.
 
 | Comando | Azione |
 | --- | --- |
@@ -44,7 +51,7 @@ La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lin
 | ↑ e ↓ | Regola il volume |
 | M | Attiva o disattiva l’audio |
 | F | Attiva o chiudi lo schermo intero |
-| I | Apri o chiudi le statistiche del player |
+| I | Apri o chiudi le statistiche per controllare la risoluzione disponibile |
 
 Per riprendere un titolo del catalogo, usa **Continua a guardare** nello stesso profilo. La sezione mostra le visioni oltre il primo minuto e sotto il 90%. Per le altre apri **La mia lista → Cronologia**.
 
