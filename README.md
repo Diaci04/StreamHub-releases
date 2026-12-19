@@ -28,14 +28,15 @@ Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttam
 - **Scegli per me** propone un film della Home che non risulta completato nel profilo. Se hai poco tempo, scegli una durata massima. Puoi chiedere un altro titolo prima di avviare il film.
 - **Continua la saga** cerca il seguito dei film completati di recente. **Nuovi episodi** propone il prossimo episodio già uscito delle serie in cronologia. Per gli episodi iniziati usa **Continua a guardare**.
 - **Home.** I film completati possono tornare nella fila **Da rivedere** dopo sei mesi. Per quelli segnati a mano bastano 30 giorni, salvo visioni recenti su StreamHub. La croce sulla locandina nasconde un consiglio senza assegnare un voto. Per rivederlo usa **Ripristina ultimo**.
-- **Impostazioni → Generali.** Qui puoi mostrare di nuovo i titoli già visti nelle sezioni esplorative. Puoi anche attivare **Luce sulla locandina del film**. Apri la scheda di un film e lascia il mouse per un attimo sulla locandina grande.
+- **Profili.** Apri il profilo nella barra laterale e premi **Fatto** per chiudere mantenendo il profilo corrente.
+- **Impostazioni → Generali.** Qui puoi mostrare di nuovo i titoli già visti nelle sezioni esplorative. **Luce sulla locandina del film** è attiva per impostazione predefinita e puoi disattivarla qui. Apri la scheda di un film e lascia il mouse per un attimo sulla locandina grande.
 - **La mia lista → Statistiche.** Scegli un anno per vedere quanto hai guardato, i titoli e i generi a cui hai dedicato più tempo e la distribuzione delle visioni per mese.
 
 ## Fonti e addon
 
 Dal profilo adulto apri **Addon → Scopri**. Cerca un servizio, seleziona il nome per leggere i dettagli e premi **Installa ora**. Se il servizio richiede una configurazione, completala nella finestra dedicata. Se il link non torna automaticamente, usa **Apri nel browser** e incolla il collegamento al manifest in StreamHub. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
 
-A parità di lingua, StreamHub dà precedenza ai flussi diretti compatibili di Toastflix e concede fino a tre secondi alla ricerca se è già pronto un torrent. Con una rete stimata da 80 Mbit/s in su, un torrent con molti seed può partire prima. La stima usa i dati disponibili sul dispositivo e i trasferimenti recenti. Il test di velocità parte solo su richiesta.
+A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, attende Toastflix fino a sei secondi. Puoi cambiare fonte manualmente dal player. Il test di velocità parte solo su richiesta nelle statistiche del player. Se gli addon non rispondono, StreamHub riprova automaticamente e ripete la ricerca al ritorno della rete.
 
 La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. I sottotitoli partono disattivati, salvo preferenze esplicite. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
 
