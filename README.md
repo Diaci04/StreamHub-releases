@@ -38,7 +38,9 @@ Dal profilo adulto apri **Addon → Scopri**. Cerca un servizio, seleziona il no
 
 A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, attende Toastflix fino a sei secondi. Puoi cambiare fonte manualmente dal player. Il test di velocità parte solo su richiesta nelle statistiche del player.
 
-Se la connessione si interrompe, StreamHub ripete la ricerca quando torna la rete. Se il film non parte dopo i tentativi automatici, premi **Riprova** oppure **Scegli fonte**. Se l’elenco è vuoto puoi scegliere su quale servizio ripetere la ricerca.
+Durante il caricamento puoi aprire **Scegli fonte** in alto a destra. Le fonti compaiono man mano che rispondono. Chiudi il menu senza scegliere per proseguire in automatico.
+
+Se una fonte si blocca, StreamHub prova le alternative compatibili e cerca nuovi link quando ha esaurito l’elenco. Se un servizio è temporaneamente irraggiungibile, riprova a intervalli crescenti mentre il player resta aperto. Se la connessione si interrompe, StreamHub ripete la ricerca quando torna la rete. Se il film non parte dopo i tentativi automatici, premi **Riprova** oppure **Scegli fonte**. Se l’elenco è vuoto puoi scegliere su quale servizio ripetere la ricerca.
 
 Per chiudere statistiche, audio, sottotitoli, timer o trasmissione, fai clic sul video fuori dal pannello. La riproduzione prosegue senza interruzioni.
 
