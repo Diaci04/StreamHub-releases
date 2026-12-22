@@ -36,7 +36,7 @@ Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttam
 
 Dal profilo adulto apri **Addon → Scopri**. Cerca un servizio, seleziona il nome per leggere i dettagli e premi **Installa ora**. Se il servizio richiede una configurazione, completala nella finestra dedicata. Se il link non torna automaticamente, usa **Apri nel browser** e incolla il collegamento al manifest in StreamHub. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
 
-A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, attende Toastflix fino a sei secondi. Puoi cambiare fonte manualmente dal player. Il test di velocità parte solo su richiesta nelle statistiche del player.
+A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, StreamHub attende Toastflix fino a 6 secondi per un nuovo titolo e fino a 12 secondi quando c’è una posizione da riprendere. La ricerca continua mentre scegli tra **Riprendi** e **Ricomincia dall’inizio**. Se preferisci partire subito, dopo 3 secondi di attesa puoi premere **Avvia subito con…** quando c’è un’alternativa disponibile. La scelta vale per questa visione. Il test di velocità parte solo su richiesta nelle statistiche del player.
 
 Durante il caricamento puoi aprire **Scegli fonte** in alto a destra. Le fonti compaiono man mano che rispondono. Chiudi il menu senza scegliere per proseguire in automatico.
 
@@ -67,6 +67,8 @@ Per riprendere un titolo del catalogo, usa **Continua a guardare** nello stesso 
 1. Collega PC e TV alla stessa rete locale. Su Fire TV apri un ricevitore DLNA compatibile.
 2. Avvia il film sul PC, seleziona audio e sottotitoli, poi premi **Trasmetti** in alto a destra e scegli il dispositivo.
 3. Lascia StreamHub aperto e il PC acceso. Per tornare sul computer interrompi la trasmissione dal player.
+
+Se fai più salti mentre la TV sta caricando, StreamHub completa il salto in corso e poi invia l’ultima posizione che hai scelto. Se la connessione si interrompe, torna al PC per riprendere dall’ultimo punto comunicato dalla TV.
 
 **La TV non compare?** Verifica che il ricevitore sia attivo, che la rete non isoli i dispositivi e che il firewall consenta StreamHub sulla rete privata. Riapri il menu o premi **Cerca di nuovo**.
 
