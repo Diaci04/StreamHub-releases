@@ -36,7 +36,7 @@ Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttam
 
 Dal profilo adulto apri **Addon → Scopri**. Cerca un servizio, seleziona il nome per leggere i dettagli e premi **Installa ora**. Se il servizio richiede una configurazione, completala nella finestra dedicata. Se il link non torna automaticamente, usa **Apri nel browser** e incolla il collegamento al manifest in StreamHub. Controlla il dominio prima di installare un servizio. I collegamenti personalizzati possono contenere credenziali, tienili privati.
 
-A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, StreamHub attende Toastflix fino a 6 secondi per un nuovo titolo e fino a 12 secondi quando c’è una posizione da riprendere. La ricerca continua mentre scegli tra **Riprendi** e **Ricomincia dall’inizio**. Se preferisci partire subito, dopo 3 secondi di attesa puoi premere **Avvia subito con…** quando c’è un’alternativa disponibile. La scelta vale per questa visione. Il test di velocità parte solo su richiesta nelle statistiche del player.
+A parità di lingua, StreamHub prova prima Toastflix anche su fibra. Se un altro addon risponde prima, StreamHub attende Toastflix fino a 6 secondi per un nuovo titolo e fino a 12 secondi quando c’è una posizione da riprendere. La ricerca continua mentre scegli tra **Riprendi** e **Ricomincia dall’inizio**. La riproduzione parte automaticamente appena il video è pronto. Il test di velocità parte solo su richiesta nelle statistiche del player.
 
 Durante il caricamento puoi aprire **Scegli fonte** in alto a destra. Le fonti compaiono man mano che rispondono. Chiudi il menu senza scegliere per proseguire in automatico.
 
