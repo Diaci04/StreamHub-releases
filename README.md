@@ -9,18 +9,29 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 1. Apri **Assets** nell’ultima versione. Scarica il file che termina in `_x64-setup.exe` e avvialo. I file `.sig` e `.json` servono all’aggiornamento automatico.
 2. Alla prima apertura scegli **Predefinita** per partire con il catalogo automatico e le fonti integrate. I profili adulti includono Toastflix, Torrentio e OpenSubtitles v3. Con **Avanzata** puoi scegliere personalmente tutti i servizi e parti con provider e automatismi disattivati.
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
-4. Per i file locali scegli le cartelle in **Impostazioni → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
+4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
-## Novità della 0.11.0
+## Novità della versione 1.3.0
+
+- **Interfaccia rinnovata.** La scheda del film dà più spazio all’immagine e mette in evidenza Riproduci. In Home puoi riconoscere più facilmente i titoli da riprendere.
+- **Modalità Cinema.** Dopo sei secondi di inattività nella scheda, la barra laterale si attenua e lo sfondo si avvicina. Muovi il mouse o premi un tasto per tornare alla vista normale. Puoi disattivarla in **Impostazioni → Generali**.
+- **Profili e impostazioni.** Il profilo attivo è indicato con “In uso”. Le opzioni per catalogo, fonti, torrent e diagnostica si trovano in **Impostazioni → Avanzate**.
+- **Player.** La posizione locale viene salvata ogni cinque secondi e in caso di interruzione. Se il video si ferma, puoi riprovare o scegliere un’altra fonte quando disponibile.
+
+## Catalogo e ricerca
 
 - **Catalogo automatico.** Con la configurazione predefinita puoi iniziare senza registrarti su TMDB. Le ricerche e le richieste di metadati passano per il servizio Cloudflare di StreamHub. Quando TMDB è indisponibile, Home e Cerca possono aprire Cinemeta per i profili adulti. Le schede alternative possono essere in inglese e non condividono la cronologia TMDB.
 - **Ricerca.** Digita un titolo, un attore o un regista. Puoi anche iniziare un cognome, ad esempio «Michael Jacks» per cercare *Michael*. Nelle ricerche per attore contano la posizione nel cast, il numero di voti e la valutazione del film. Doppiaggi e immagini d’archivio hanno meno peso quando sono segnalati. Premi Invio per cercare subito. Aggiungi l’anno per distinguere i remake. Le ricerche ripetute riutilizzano i risultati recenti.
 - **Consigli.** StreamHub combina i dati di catalogo con le tue preferenze sul dispositivo. Due profili possono avere consigli diversi anche con il catalogo condiviso.
-- **[Catalogo mobile](https://streamhub-api.davide-iaci.workers.dev/).** Tendenze raccoglie i titoli della settimana su TMDB. La mia lista rimane nel browser del telefono. Al momento la pagina consente di cercare e salvare titoli. La riproduzione e la sincronizzazione con il PC non sono incluse.
+- **[Catalogo mobile](https://streamhub-api.davide-iaci.workers.dev/).** Tendenze raccoglie i titoli della settimana su TMDB. La mia lista rimane nel browser del telefono. La disponibilità dei video sul telefono dipende dalle fonti compatibili con il browser.
 
 ### Chiave TMDB personale facoltativa
 
-Puoi cambiare servizio in **Impostazioni → Catalogo**. Per collegarti direttamente a TMDB, accedi a [TMDB → Impostazioni → API](https://www.themoviedb.org/settings/api) e richiedi l’accesso se necessario. Incolla la **Chiave API (v3)** oppure il **Token di accesso in lettura (v4)** e salva. La chiave personale ha la precedenza. Se vedi le schede ma il video non parte, controlla le fonti.
+Puoi cambiare servizio in **Impostazioni → Avanzate → Catalogo**. Per collegarti direttamente a TMDB, accedi a [TMDB → Impostazioni → API](https://www.themoviedb.org/settings/api) e richiedi l’accesso se necessario. Incolla la **Chiave API (v3)** oppure il **Token di accesso in lettura (v4)** e salva. La chiave personale ha la precedenza. Se vedi le schede ma il video non parte, controlla le fonti.
+
+## Profili e film simili
+
+Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi usare un avatar predefinito o la tua iniziale colorata. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
 
 ## Preferenze e statistiche
 
