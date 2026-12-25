@@ -11,12 +11,18 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
+## Novità della versione 2.1
+
+- **Quaranta personaggi per i profili.** Da Dracula a Sherlock Holmes, disegnati per StreamHub, ognuno con il suo sfondo. Sostituiscono figure, iniziali e foto: il tuo avatar diventa un personaggio, che puoi cambiare in **Gestisci profili**.
+- **Chiudi l’app e il film resta.** Durante un film la X di StreamHub apre la finestra piccola; la X del riquadro chiude l’app. Si regola in **Impostazioni → Riproduzione**.
+- **Pulsanti della finestra piccola** più grandi e sempre premibili.
+
 ## Novità della versione 2.0
 
 - **Toastflix sempre per primo.** Le fonti si preparano già dalla scheda e gli altri addon partono solo se nessuna fonte Toastflix si apre. Se un collegamento scade, il film riprende dallo stesso punto.
 - **Player più semplice.** Schermate di pausa e di fine film, finestra piccola sempre in primo piano (tasto **P**) e tasti multimediali. **Salta intro** compare solo quando si conoscono i tempi della sigla.
 - **Una scritta per ogni titolo.** È il logo caricato dalla comunità di TMDB. Se manca, la compone StreamHub.
-- **Avatar, atmosfera e Impostazioni.** 114 figure o una tua foto, sfondi con i colori del titolo e un campo di ricerca nelle Impostazioni.
+- **Atmosfera e Impostazioni.** Sfondi con i colori del titolo e un campo di ricerca nelle Impostazioni.
 - **Home e ricerca.** I titoli che togli dai visti tornano in **Da rivedere**. La ricerca capisce errori di battitura, apostrofi e nomi di persone.
 - **TV senza Chromecast.** Fire TV Stick, console e altre TV ricevono il video dal loro browser, senza installare un’app.
 - **Il tuo anno** nelle statistiche, con ore, generi e titoli più guardati.
