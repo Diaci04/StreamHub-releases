@@ -13,6 +13,7 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 
 ## Novità della versione 2.1
 
+- **La stessa libreria su tutti i PC.** Crea un codice, scrivilo sugli altri computer e lista, voti, cronologia e punto di ripresa ti seguono, senza account. In alternativa puoi usare una cartella del tuo cloud. [Come si accende](#sincronizzazione-tra-computer).
 - **Quaranta personaggi per i profili.** Da Dracula a Sherlock Holmes, disegnati per StreamHub, ognuno con il suo sfondo. Sostituiscono figure, iniziali e foto: il tuo avatar diventa un personaggio, che puoi cambiare in **Gestisci profili**.
 - **Chiudi l’app e il film resta.** Durante un film la X di StreamHub apre la finestra piccola; la X del riquadro chiude l’app. Si regola in **Impostazioni → Riproduzione**.
 - **Pulsanti della finestra piccola** più grandi e sempre premibili.
@@ -40,7 +41,7 @@ Puoi cambiare servizio in **Impostazioni → Avanzate → Catalogo**. Per colleg
 
 ## Profili e film simili
 
-Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere una figura, la tua iniziale o una foto. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
+Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere tra quaranta personaggi. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
 
 ## Preferenze e statistiche
 
@@ -52,6 +53,19 @@ Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi sceglier
 - **Impostazioni → Generali.** Qui decidi se nascondere i titoli già visti.
 - **Impostazioni → Aspetto.** Scegli il colore dell’app e attiva o disattiva **Atmosfera**, **Luce sulla locandina** e **Modalità Cinema**.
 - **La mia lista → Statistiche.** Scegli un anno per vedere quanto hai guardato, i titoli e i generi a cui hai dedicato più tempo e la distribuzione delle visioni per mese.
+
+## Sincronizzazione tra computer
+
+Apri **Impostazioni → Sincronizzazione e dati** e scegli lo stesso servizio su ogni computer.
+
+**Cloudflare**, il più semplice:
+
+1. Sul primo computer premi **Crea il codice**.
+2. Sugli altri scegli **Cloudflare**, scrivi il codice sotto **Ho già un codice** e premi **Collega**. Arrivano i profili e le loro librerie. I PIN restano su ogni computer.
+
+La libreria viene cifrata sul tuo PC: senza il codice non la legge nessuno, nemmeno chi gestisce il servizio. Conserva il codice come una password, perché chi lo ha può leggere e modificare la libreria e nessuno può recuperarlo. Se non lo usi per un anno, i dati si eliminano da soli. Puoi eliminarli quando vuoi con **Elimina tutto da Cloudflare**.
+
+**Il tuo cloud** usa una cartella di OneDrive, Google Drive, iCloud Drive o Dropbox. Installa sul PC il programma del servizio, scegli la sua cartella e ripeti sugli altri computer. Chi può aprire la cartella può leggere la libreria.
 
 ## Fonti e addon
 
