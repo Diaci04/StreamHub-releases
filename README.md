@@ -11,12 +11,19 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
+## Novità della versione 2.1
+
+- **La stessa libreria su tutti i PC.** Crea un codice, scrivilo sugli altri computer e lista, voti, cronologia e punto di ripresa ti seguono, senza account. In alternativa puoi usare una cartella del tuo cloud. [Come si accende](#sincronizzazione-tra-computer).
+- **Quaranta personaggi per i profili.** Da Dracula a Sherlock Holmes, disegnati per StreamHub, ognuno con il suo sfondo. Sostituiscono figure, iniziali e foto: il tuo avatar diventa un personaggio, che puoi cambiare in **Gestisci profili**.
+- **Chiudi l’app e il film resta.** Durante un film la X di StreamHub apre la finestra piccola; la X del riquadro chiude l’app. Si regola in **Impostazioni → Riproduzione**.
+- **Pulsanti della finestra piccola** più grandi e sempre premibili.
+
 ## Novità della versione 2.0
 
 - **Toastflix sempre per primo.** Le fonti si preparano già dalla scheda e gli altri addon partono solo se nessuna fonte Toastflix si apre. Se un collegamento scade, il film riprende dallo stesso punto.
 - **Player più semplice.** Schermate di pausa e di fine film, finestra piccola sempre in primo piano (tasto **P**) e tasti multimediali. **Salta intro** compare solo quando si conoscono i tempi della sigla.
 - **Una scritta per ogni titolo.** È il logo caricato dalla comunità di TMDB. Se manca, la compone StreamHub.
-- **Avatar, atmosfera e Impostazioni.** 114 figure o una tua foto, sfondi con i colori del titolo e un campo di ricerca nelle Impostazioni.
+- **Atmosfera e Impostazioni.** Sfondi con i colori del titolo e un campo di ricerca nelle Impostazioni.
 - **Home e ricerca.** I titoli che togli dai visti tornano in **Da rivedere**. La ricerca capisce errori di battitura, apostrofi e nomi di persone.
 - **TV senza Chromecast.** Fire TV Stick, console e altre TV ricevono il video dal loro browser, senza installare un’app.
 - **Il tuo anno** nelle statistiche, con ore, generi e titoli più guardati.
@@ -34,7 +41,7 @@ Puoi cambiare servizio in **Impostazioni → Avanzate → Catalogo**. Per colleg
 
 ## Profili e film simili
 
-Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere una figura, la tua iniziale o una foto. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
+Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere tra quaranta personaggi. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
 
 ## Preferenze e statistiche
 
@@ -46,6 +53,19 @@ Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi sceglier
 - **Impostazioni → Generali.** Qui decidi se nascondere i titoli già visti.
 - **Impostazioni → Aspetto.** Scegli il colore dell’app e attiva o disattiva **Atmosfera**, **Luce sulla locandina** e **Modalità Cinema**.
 - **La mia lista → Statistiche.** Scegli un anno per vedere quanto hai guardato, i titoli e i generi a cui hai dedicato più tempo e la distribuzione delle visioni per mese.
+
+## Sincronizzazione tra computer
+
+Apri **Impostazioni → Sincronizzazione e dati** e scegli lo stesso servizio su ogni computer.
+
+**Cloudflare**, il più semplice:
+
+1. Sul primo computer premi **Crea il codice**.
+2. Sugli altri scegli **Cloudflare**, scrivi il codice sotto **Ho già un codice** e premi **Collega**. Arrivano i profili e le loro librerie. I PIN restano su ogni computer.
+
+La libreria viene cifrata sul tuo PC: senza il codice non la legge nessuno, nemmeno chi gestisce il servizio. Conserva il codice come una password, perché chi lo ha può leggere e modificare la libreria e nessuno può recuperarlo. Se non lo usi per un anno, i dati si eliminano da soli. Puoi eliminarli quando vuoi con **Elimina tutto da Cloudflare**.
+
+**Il tuo cloud** usa una cartella di OneDrive, Google Drive, iCloud Drive o Dropbox. Installa sul PC il programma del servizio, scegli la sua cartella e ripeti sugli altri computer. Chi può aprire la cartella può leggere la libreria.
 
 ## Fonti e addon
 
