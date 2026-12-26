@@ -11,6 +11,13 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
+## Novità della versione 2.3
+
+- **Ricerca più sveglia.** Il titolo che conosci viene per primo: «breaking» dà Breaking Bad. Capisce sigle e soprannomi («got», «uomo ragno») e i seguiti col numero («avatar 2», «harry potter 3»).
+- **Qualità vera.** I video partono dalla qualità migliore, anche sulla TV, e scendono solo se la linea non basta. Il pulsante della fonte mostra la qualità del video che stai guardando, non quella dichiarata dal sito.
+- **Gratis su RaiPlay e Plex.** Se un film si può vedere gratis su questi servizi, dalla scheda lo apri con un clic sul sito ufficiale.
+- **Dopo la pausa del computer.** Quando riapri il PC il player aspetta che torni la rete e parte da solo, senza riavviare StreamHub.
+
 ## Novità della versione 2.2
 
 - **Quaranta avatar in più**, dedicati ai film e alle serie più famosi: da Breaking Bad a Toy Story, da Frozen a Squid Game. Con i personaggi classici fanno ottanta. Li trovi in **Gestisci profili**.
@@ -38,7 +45,7 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 ## Catalogo e ricerca
 
 - **Catalogo automatico.** Con la configurazione predefinita puoi iniziare senza registrarti su TMDB. Le ricerche e le richieste di metadati passano per il servizio Cloudflare di StreamHub. Quando TMDB è indisponibile, Home e Cerca possono aprire Cinemeta per i profili adulti. Le schede alternative possono essere in inglese e non condividono la cronologia TMDB.
-- **Ricerca.** Digita un titolo, un attore o un regista. Gli errori di battitura vengono corretti: «trosi» trova Massimo Troisi. **Cerca proprio…** ripete la ricerca con le parole esatte. Funzionano anche frasi come «film con favino» e «stranger things stagione 5». Premi Invio per cercare subito. Aggiungi l’anno per distinguere i remake. Le ricerche ripetute riutilizzano i risultati recenti.
+- **Ricerca.** Digita un titolo, un attore o un regista. Gli errori di battitura vengono corretti: «trosi» trova Massimo Troisi. **Cerca proprio…** ripete la ricerca con le parole esatte. Un numero dopo il nome di una saga trova il film giusto: «dune 2», «matrix 2». Funzionano anche frasi come «film con favino» e «stranger things stagione 5». Premi Invio per cercare subito. Aggiungi l’anno per distinguere i remake. Le ricerche ripetute riutilizzano i risultati recenti.
 - **Consigli.** StreamHub combina i dati di catalogo con le tue preferenze sul dispositivo. Due profili possono avere consigli diversi anche con il catalogo condiviso.
 - **[Catalogo mobile](https://streamhub-api.davide-iaci.workers.dev/).** Tendenze raccoglie i titoli della settimana su TMDB. La mia lista rimane nel browser del telefono. La disponibilità dei video sul telefono dipende dalle fonti compatibili con il browser.
 
@@ -86,7 +93,7 @@ Se una fonte si blocca, StreamHub prova le alternative compatibili e cerca nuovi
 
 Per chiudere statistiche, audio, sottotitoli, timer o trasmissione, fai clic sul video fuori dal pannello. La riproduzione prosegue senza interruzioni.
 
-La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. I sottotitoli partono disattivati, salvo preferenze esplicite. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
+La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lingua. Se un link scade, riprova o scegli un altro server. Le lingue e la qualità nell’elenco sono indicazioni del fornitore; per la fonte in uso la qualità è quella vera del video. Nel menu **Audio** trovi le tracce rilevate per il video aperto. Per vedere un film in italiano quando manca la traccia IT, scegli un’altra fonte. I sottotitoli partono disattivati, salvo preferenze esplicite. In **Sottotitoli** puoi anche caricare un file SRT o WebVTT.
 
 ## Durante la visione
 
