@@ -11,6 +11,13 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puo
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
+## Novità della versione 2.2
+
+- **Quaranta avatar in più**, dedicati ai film e alle serie più famosi: da Breaking Bad a Toy Story, da Frozen a Squid Game. Con i personaggi classici fanno ottanta. Li trovi in **Gestisci profili**.
+- **Comandi dalla TV.** Se apri StreamHub nel browser della TV, dal suo telecomando scegli audio e sottotitoli, salti la sigla, passi all’episodio successivo e riprendi un titolo iniziato.
+- **Minuti giusti sulla TV.** Dopo un salto avanti lo schermo mostra i minuti del film invece di ripartire da zero, sulle TV che accettano il salto.
+- **Più velocità.** La mia lista, i titoli visti e la cronologia si aprono molto più in fretta quando sono lunghi. Nella Home **La mia lista** mostra i primi trenta titoli, gli altri sono in **Vedi tutto**.
+
 ## Novità della versione 2.1
 
 - **La stessa libreria su tutti i PC.** Crea un codice, scrivilo sugli altri computer e lista, voti, cronologia e punto di ripresa ti seguono, senza account. In alternativa puoi usare una cartella del tuo cloud. [Come si accende](#sincronizzazione-tra-computer).
@@ -41,7 +48,7 @@ Puoi cambiare servizio in **Impostazioni → Avanzate → Catalogo**. Per colleg
 
 ## Profili e film simili
 
-Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere tra quaranta personaggi. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
+Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere tra ottanta avatar. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
 
 ## Preferenze e statistiche
 
@@ -106,7 +113,7 @@ Per riprendere un titolo del catalogo, usa **Continua a guardare** nello stesso 
 ## Trasmettere alla TV
 
 1. Collega PC e TV alla stessa rete locale.
-2. Avvia il film sul PC, seleziona audio e sottotitoli, poi premi **Trasmetti** in alto a destra e scegli il dispositivo. Su Fire TV Stick, console e TV senza Chromecast scegli **Usa il browser della TV** e apri sulla TV l’indirizzo indicato.
+2. Avvia il film sul PC, seleziona audio e sottotitoli, poi premi **Trasmetti** in alto a destra e scegli il dispositivo. Su Fire TV Stick, console e TV senza Chromecast scegli **Usa il browser della TV** e apri sulla TV l’indirizzo indicato: da lì puoi usare anche il telecomando della TV.
 3. Lascia StreamHub aperto e il PC acceso. Uscendo dal player il video continua sulla TV e nell’app resta un mini telecomando. Per tornare sul computer interrompi la trasmissione dal player.
 
 Se fai più salti mentre la TV sta caricando, StreamHub completa il salto in corso e poi invia l’ultima posizione che hai scelto. Se la connessione si interrompe, torna al PC per riprendere dall’ultimo punto comunicato dalla TV.
