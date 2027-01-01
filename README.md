@@ -1,15 +1,35 @@
 # StreamHub · Guida rapida
 
-StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puoi creare liste personali, riprendere la visione da dove ti eri fermato e trasmettere il video a una TV compatibile.
+StreamHub riunisce film, serie TV e video locali in un catalogo per Windows e Mac. Puoi creare liste personali, riprendere la visione da dove ti eri fermato e trasmettere il video a una TV compatibile.
 
-[Scarica l’ultima versione per Windows](https://github.com/Diaci04/StreamHub-releases/releases/latest) · [Tutte le versioni](https://github.com/Diaci04/StreamHub-releases/releases)
+[Scarica l’ultima versione per Windows e Mac](https://github.com/Diaci04/StreamHub-releases/releases/latest) · [Tutte le versioni](https://github.com/Diaci04/StreamHub-releases/releases)
 
 ## Installazione e primo avvio
 
-1. Apri **Assets** nell’ultima versione. Scarica il file che termina in `_x64-setup.exe` e avvialo. I file `.sig` e `.json` servono all’aggiornamento automatico.
+1. Apri **Assets** nell’ultima versione. Su Windows scarica il file che termina in `_x64-setup.exe` e avvialo. Su Mac segui [questi passaggi](#installazione-su-mac). I file `.sig` e `.json` servono all’aggiornamento automatico.
 2. Alla prima apertura scegli **Predefinita** per partire con il catalogo automatico e le fonti integrate. I profili adulti includono Toastflix, Torrentio e OpenSubtitles v3. Con **Avanzata** puoi scegliere personalmente tutti i servizi e parti con provider e automatismi disattivati.
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
+
+### Installazione su Mac
+
+Serve un Mac con chip Apple (M1 o successivo) e macOS 13 o successivo. I Mac con processore Intel non sono supportati.
+
+1. Scarica il file che termina in `_aarch64.dmg`, aprilo e trascina StreamHub in **Applicazioni**.
+2. Apri StreamHub. macOS blocca il primo avvio perché l’app non è autenticata da Apple: se ti fidi della provenienza, vai in **Impostazioni di Sistema → Privacy e sicurezza** e scegli **Apri comunque**.
+3. La prima volta che cerchi una TV, consenti l’accesso alla rete locale.
+
+Per aggiornare ripeti il passaggio 1 con il nuovo DMG: profili e libreria restano.
+
+## Novità della versione 2.4
+
+- **Episodi nel player.** Premi **E** o il pulsante degli episodi per cambiare puntata senza uscire dal video, anche mentre guardi sulla TV.
+- **Velocità di riproduzione** da 0,5× a 2×, dal menu **Altro**. Resta la stessa per tutta la serie. Non vale per il video sulla TV.
+- **Nuove puntate.** Windows ti avvisa quando esce un episodio di una serie che segui, anche con StreamHub chiuso. Si spegne in **Impostazioni → Generali**.
+- **La mia lista** mostra prima ciò che puoi vedere subito, poi i titoli in arrivo con la loro data.
+- **Ricerca più precisa.** Il miglior risultato è in evidenza e si guarda da lì. Con «breaking bad s02e05» parti da quell’episodio.
+- **Guarda sulla TV** dalla scheda del titolo. Il mini telecomando ha la barra del tempo e il volume.
+- **Home più corta**, con **Nuovi episodi** subito dopo **Continua a guardare**.
 
 ## Novità della versione 2.3
 
@@ -55,7 +75,7 @@ Puoi cambiare servizio in **Impostazioni → Avanzate → Catalogo**. Per colleg
 
 ## Profili e film simili
 
-Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere tra ottanta avatar. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
+Premi il profilo in basso a sinistra per aprire **Chi guarda?**. Scegli un avatar per entrare, o la matita per modificarne nome e ritratto. Il pulsante in alto a sinistra torna al profilo in uso. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
 
 ## Preferenze e statistiche
 
@@ -63,7 +83,6 @@ Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi sceglier
 - **Scegli per me** propone un film della Home che non risulta completato nel profilo. Se hai poco tempo, scegli una durata massima. Puoi chiedere un altro titolo prima di avviare il film.
 - **Continua la saga** cerca il seguito dei film completati di recente. **Nuovi episodi** propone il prossimo episodio già uscito delle serie in cronologia. Per gli episodi iniziati usa **Continua a guardare**.
 - **Home.** I titoli che togli dai visti compaiono in **Da rivedere**, insieme ad alcuni film visti da tempo. **Non mi interessa** nasconde un consiglio senza assegnare un voto.
-- **Profili.** Apri il profilo nella barra laterale e premi **Fatto** per chiudere mantenendo il profilo corrente.
 - **Impostazioni → Generali.** Qui decidi se nascondere i titoli già visti.
 - **Impostazioni → Aspetto.** Scegli il colore dell’app e attiva o disattiva **Atmosfera**, **Luce sulla locandina** e **Modalità Cinema**.
 - **La mia lista → Statistiche.** Scegli un anno per vedere quanto hai guardato, i titoli e i generi a cui hai dedicato più tempo e la distribuzione delle visioni per mese.
@@ -112,6 +131,8 @@ La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lin
 | C | Attiva o disattiva i sottotitoli |
 | S | Salta sigla, riassunto o titoli di coda |
 | N | Prossimo episodio |
+| E | Apri l’elenco degli episodi |
+| < e > | Rallenta o accelera il video |
 | I | Apri o chiudi le statistiche per controllare la risoluzione disponibile |
 | ? | Mostra tutti i comandi |
 
@@ -131,6 +152,6 @@ Se fai più salti mentre la TV sta caricando, StreamHub completa il salto in cor
 
 ## Aggiornamenti e dati
 
-Controlla **Impostazioni → Aggiornamenti**. Prima di aggiornare il database, StreamHub ne salva una copia. Prima di cambiare computer esporta la libreria da **Impostazioni → Sincronizzazione e dati** e conserva il backup in un luogo sicuro.
+Controlla **Impostazioni → Aggiornamenti**. Su Mac l’app segnala la versione nuova e apre la pagina da cui scaricarla. Prima di aggiornare il database, StreamHub ne salva una copia. Prima di cambiare computer esporta la libreria da **Impostazioni → Sincronizzazione e dati** e conserva il backup in un luogo sicuro.
 
 Per segnalare un problema annota versione di StreamHub, modello del ricevitore, tipo di fonte e minuto in cui accade. Oscura chiavi, indirizzi di rete e link personali nelle schermate.
