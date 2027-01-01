@@ -13,9 +13,9 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows e Ma
 
 ### Installazione su Mac
 
-Serve un Mac con chip Apple (M1 o successivo) e macOS 13 o successivo. I Mac con processore Intel non sono supportati.
+Serve macOS 13 o successivo. Lo stesso file va bene per i Mac con chip Apple (M1 e successivi) e per quelli con processore Intel.
 
-1. Scarica il file che termina in `_aarch64.dmg`, aprilo e trascina StreamHub in **Applicazioni**.
+1. Scarica il file che termina in `_universal.dmg`, aprilo e trascina StreamHub in **Applicazioni**.
 2. Apri StreamHub. macOS blocca il primo avvio perché l’app non è autenticata da Apple: se ti fidi della provenienza, vai in **Impostazioni di Sistema → Privacy e sicurezza** e scegli **Apri comunque**.
 3. La prima volta che cerchi una TV, consenti l’accesso alla rete locale.
 
