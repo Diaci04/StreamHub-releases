@@ -120,6 +120,8 @@ La freccia accanto alla fonte nel player apre l’elenco. Filtra per addon e lin
 | C | Attiva o disattiva i sottotitoli |
 | S | Salta sigla, riassunto o titoli di coda |
 | N | Prossimo episodio |
+| E | Apri l’elenco degli episodi |
+| < e > | Rallenta o accelera il video |
 | I | Apri o chiudi le statistiche per controllare la risoluzione disponibile |
 | ? | Mostra tutti i comandi |
 
