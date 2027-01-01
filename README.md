@@ -13,6 +13,12 @@ StreamHub riunisce film, serie TV e video locali in un catalogo per Windows e ma
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
 
+## Novità della versione 2.4.1
+
+- **Minuti giusti sulla TV.** Se mandi avanti un film, molte più TV restano al minuto giusto invece di ripartire da zero. Vale anche con Chromecast.
+- **Pause lunghe.** Se la TV si addormenta o chiude il video, premi play in StreamHub: il film riparte dallo stesso minuto.
+- **Meno interruzioni.** Se la fonte si blocca per qualche secondo, la trasmissione aspetta e continua da sola.
+
 ## Novità della versione 2.4
 
 - Premi **E** durante una serie per cambiare episodio. In **Altro** puoi scegliere la velocità da 0,5× a 2×.
@@ -134,6 +140,8 @@ Per riprendere un titolo del catalogo, usa **Continua a guardare** nello stesso 
 3. Lascia StreamHub aperto e il PC acceso. Uscendo dal player il video continua sulla TV e nell’app resta un mini telecomando. Per tornare sul computer interrompi la trasmissione dal player.
 
 Se fai più salti mentre la TV sta caricando, StreamHub completa il salto in corso e poi invia l’ultima posizione che hai scelto. Se la connessione si interrompe, torna al PC per riprendere dall’ultimo punto comunicato dalla TV.
+
+Dopo una pausa lunga premi play in StreamHub. Se la TV è spenta, accendila prima: il film riparte dallo stesso minuto. Per chiudere la trasmissione mentre è in pausa usa StreamHub, non il telecomando della TV.
 
 **La TV non compare?** Verifica che il ricevitore sia attivo, che la rete non isoli i dispositivi e che il firewall consenta StreamHub sulla rete privata. Riapri il menu o premi **Cerca di nuovo**.
 
