@@ -1,15 +1,24 @@
 # StreamHub · Guida rapida
 
-StreamHub riunisce film, serie TV e video locali in un catalogo per Windows. Puoi creare liste personali, riprendere la visione da dove ti eri fermato e trasmettere il video a una TV compatibile.
+StreamHub riunisce film, serie TV e video locali in un catalogo per Windows e macOS. Puoi creare liste personali, riprendere la visione da dove ti eri fermato e trasmettere il video a una TV compatibile.
 
-[Scarica l’ultima versione per Windows](https://github.com/Diaci04/StreamHub-releases/releases/latest) · [Tutte le versioni](https://github.com/Diaci04/StreamHub-releases/releases)
+[Scarica l’ultima versione per Windows e Mac](https://github.com/Diaci04/StreamHub-releases/releases/latest) · [Tutte le versioni](https://github.com/Diaci04/StreamHub-releases/releases)
 
 ## Installazione e primo avvio
 
-1. Apri **Assets** nell’ultima versione. Scarica il file che termina in `_x64-setup.exe` e avvialo. I file `.sig` e `.json` servono all’aggiornamento automatico.
+1. Apri **Assets** nell’ultima versione e scegli il file per il tuo computer.
+   - **Windows 10/11 a 64 bit** — Scarica ed esegui il file `_x64-setup.exe`. I file `.sig` e `.json` servono all’aggiornamento automatico.
+   - **Mac con macOS 13 o successivo** — Il file `_universal.dmg` funziona su Intel e Apple Silicon. Aprilo e trascina StreamHub in Applicazioni. L’app ha una firma locale e non è autenticata da Apple. Se il primo avvio viene bloccato perché lo sviluppatore non è verificato e ti fidi della provenienza, vai in **Impostazioni di Sistema → Privacy e sicurezza → Apri comunque**. Per aggiornare, chiudi l’app e sostituiscila con la nuova versione in Applicazioni.
 2. Alla prima apertura scegli **Predefinita** per partire con il catalogo automatico e le fonti integrate. I profili adulti includono Toastflix, Torrentio e OpenSubtitles v3. Con **Avanzata** puoi scegliere personalmente tutti i servizi e parti con provider e automatismi disattivati.
 3. Segui i pulsanti evidenziati per provare le varie sezioni. Puoi saltare la guida con **Salta guida** o Esc e riaprirla dal **?** accanto a Impostazioni. L’aggiornamento mantiene il profilo e non ripete la guida. Nei profili adulti vengono aggiunti gli addon predefiniti mancanti. Puoi disattivarli in **Addon**.
 4. Per i file locali scegli le cartelle in **Impostazioni → Avanzate → Addon e fonti → Provider**. Cerca un film o una serie, apri la scheda e scegli **Riproduci**. Per le serie scegli stagione ed episodio.
+
+## Novità della versione 2.4
+
+- Premi **E** durante una serie per cambiare episodio. In **Altro** puoi scegliere la velocità da 0,5× a 2×.
+- Prova a cercare **Breaking Bad S02E05** per andare direttamente alla puntata. In Home trovi **Nuovi episodi** dopo **Continua a guardare**.
+- Dalla scheda scegli **Guarda sulla TV** e usa il telecomando in StreamHub per cambiare posizione e volume. Sul Mac consenti l’accesso alla rete locale quando richiesto.
+- Su Windows puoi attivare o disattivare gli avvisi per le nuove puntate in **Impostazioni → Generali**.
 
 ## Novità della versione 2.3
 
@@ -55,7 +64,7 @@ Puoi cambiare servizio in **Impostazioni → Avanzate → Catalogo**. Per colleg
 
 ## Profili e film simili
 
-Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi scegliere tra ottanta avatar. Premi **Fatto** per chiudere. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
+Apri il profilo in basso a sinistra. In **Chi guarda?** seleziona un avatar per entrare oppure la matita per modificarlo. **Salva modifiche** conserva il profilo in uso. Per uscire senza cambiare account scegli **Torna a** seguito dal tuo nome. In fondo alla scheda di un film trovi **Film simili** quando il catalogo offre suggerimenti. Gli altri capitoli della saga compaiono separatamente.
 
 ## Preferenze e statistiche
 
@@ -63,7 +72,6 @@ Apri il profilo in basso a sinistra e scegli **Gestisci profili**. Puoi sceglier
 - **Scegli per me** propone un film della Home che non risulta completato nel profilo. Se hai poco tempo, scegli una durata massima. Puoi chiedere un altro titolo prima di avviare il film.
 - **Continua la saga** cerca il seguito dei film completati di recente. **Nuovi episodi** propone il prossimo episodio già uscito delle serie in cronologia. Per gli episodi iniziati usa **Continua a guardare**.
 - **Home.** I titoli che togli dai visti compaiono in **Da rivedere**, insieme ad alcuni film visti da tempo. **Non mi interessa** nasconde un consiglio senza assegnare un voto.
-- **Profili.** Apri il profilo nella barra laterale e premi **Fatto** per chiudere mantenendo il profilo corrente.
 - **Impostazioni → Generali.** Qui decidi se nascondere i titoli già visti.
 - **Impostazioni → Aspetto.** Scegli il colore dell’app e attiva o disattiva **Atmosfera**, **Luce sulla locandina** e **Modalità Cinema**.
 - **La mia lista → Statistiche.** Scegli un anno per vedere quanto hai guardato, i titoli e i generi a cui hai dedicato più tempo e la distribuzione delle visioni per mese.
